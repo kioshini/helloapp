@@ -13,3 +13,5 @@ def GreetBlack():
 
 if __name__ == '__main__':
     Hello()
+    GreetWhite()
+    GreetBlack()
